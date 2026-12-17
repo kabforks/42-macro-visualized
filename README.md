@@ -180,7 +180,7 @@ The arrows describe changes in growth and inflation rates. **Deflation** here ca
 ## 6. Global Macro Risk Matrix
 
 ```mermaid
-%%{init: {"flowchart":{"padding":3,"nodeSpacing":12,"rankSpacing":20,"diagramPadding":4,"useMaxWidth":true}}}%%
+%%{init: {"flowchart":{"padding":8,"nodeSpacing":12,"rankSpacing":20,"subGraphTitleMargin":{"top":4,"bottom":16},"diagramPadding":4,"useMaxWidth":true}}}%%
 flowchart TD
     subgraph INPUT["42 instruments"]
         EQ["Equities<br/>ES · NQ · RTY · Nikkei"]
